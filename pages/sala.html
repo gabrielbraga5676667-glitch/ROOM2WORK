@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sala Premium | Room2WRK</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/sala.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+<body>
+
+<header class="header">
+
+    <div class="container">
+
+        <a href="../index.html" class="logo">
+            Room2WRK
+        </a>
+
+        <nav class="navbar">
+
+            <ul class="nav-list">
+
+                <li><a href="../index.html">Início</a></li>
+                <li><a href="salas.html">Salas</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html">Contato</a></li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+
+<header class="header">
+
+    <div class="container">
+
+        <a href="../index.html" class="logo">
+            Room2WRK
+        </a>
+
+        <nav class="navbar">
+
+            <ul class="nav-list">
+
+                <li><a href="../index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="salas.html">Salas</a></li>
+                <li><a href="pesquisa.html">Pesquisa</a></li>
+                <li><a href="contato.html">Contato</a></li>
+
+            </ul>
+
+        </nav>
+
+        <a href="salas.html" class="btn-primary">
+            Encontrar Salas
+        </a>
+
+    </div>
+
+</header> 
+
+<main>
+
+<section class="room-page">
+
+    <div class="container">
+
+        <div class="gallery">
+
+            <img id="mainImage" class="main-image" src="../img/rooms/sala1.jpg" alt="Sala Premium">
+
+            <div class="gallery-grid">
+
+            <img src="../img/rooms/sala1.jpg" class="thumbnail active" alt="Sala 1">
+
+            <img src="../img/rooms/sala2.jpg" class="thumbnail" alt="Sala 2">
+
+            <img src="../img/rooms/sala3.jpg" class="thumbnail" alt="Sala 3">
+
+ </div>
+
+        </div>
+
+        <div class="room-content">
+
+            <h1 id="roomName"></h1>
+
+            <p class="rating" id="roomRating"></p>
+            </p>
+
+            <p id="roomLocation"></p>
+
+            <p id="roomCapacity"></p>
+
+            <p id="roomDescription"></p>
+
+            <h2>Descrição</h2>
+
+            <p>
+
+                Espaço moderno para reuniões, treinamentos,
+                entrevistas e trabalho colaborativo.
+                Ambiente climatizado, internet de alta velocidade
+                e infraestrutura completa.
+
+            </p>
+
+            <div class="price-box">
+
+    <h2>Faça sua Reserva</h2>
+
+    <label>Data</label>
+
+    <input type="date" id="dataReserva">
+
+    <label>Horário</label>
+
+    <select id="horario">
+
+        <option>08:00</option>
+        <option>09:00</option>
+        <option>10:00</option>
+        <option>11:00</option>
+        <option>12:00</option>
+        <option>13:00</option>
+        <option>14:00</option>
+        <option>15:00</option>
+        <option>16:00</option>
+        <option>17:00</option>
+
+    </select>
+
+    <label>Quantidade de Horas</label>
+
+    <select id="horas">
+
+        <option value="1">1 Hora</option>
+        <option value="2">2 Horas</option>
+        <option value="3">3 Horas</option>
+        <option value="4">4 Horas</option>
+        <option value="5">5 Horas</option>
+        <option value="6">6 Horas</option>
+        <option value="7">7 Horas</option>
+        <option value="8">8 Horas</option>
+
+    </select>
+
+    <h3>
+
+        Total:
+        <span id="valorTotal">
+         <span id="roomPrice"></span>
+        </span>
+
+    </h3>
+
+    <button class="btn-primary" id="reservar">
+
+        Reservar Agora
+
+    </button>
+
+</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer class="footer">
+
+    <div class="container">
+
+        <p>
+
+            © 2026 Room2WRK
+
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="../js/sala.js"></script>
+
+</body>
+
+</html> 
